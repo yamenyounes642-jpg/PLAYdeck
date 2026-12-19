@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlayDeck – Free Online Games</title>
+<meta name="description" content="Play hundreds of free browser games: action, football, sports, racing, .io, 2 player, puzzle and board games. No downloads.">
+<meta name="theme-color" content="#0f3d3e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f4,#0b1414);--ink:light-dark(#0d1b1c,#eef3f2);--muted:light-dark(#536364,#9fb0ae);--card:light-dark(#fff,#132122);--line:light-dark(#dde4e3,#223536);--brand:#0f3d3e;--sun:#ffcf33;--hot:#ff6b57}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:150px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,system-ui,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(16px,4vw)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--brand);color:#fff;z-index:30}
+@media(min-width:641px){header{position:sticky;top:0;box-shadow:0 8px 24px -16px #0009}}
+.bar{display:flex;align-items:center;gap:14px;padding-block:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 24px/1 Outfit,sans-serif;white-space:nowrap;margin-right:auto}
+.logo svg{width:38px;height:38px;flex:none}
+.search{flex:1;position:relative;max-width:560px}
+.search input{width:100%;height:46px;border-radius:999px;border:0;padding:0 48px 0 46px;font-size:16px;background:#ffffff1f;color:#fff}
+.search input::placeholder{color:#ffffffa8}
+.search input:focus{background:#fff;color:#0d1b1c;outline:none;box-shadow:0 0 0 3px var(--sun)}
+.search input:focus::placeholder{color:#6b7b7c}
+.search>svg{position:absolute;left:15px;top:13px;width:20px;height:20px;pointer-events:none;opacity:.85}
+.search input:focus+svg{color:#0d1b1c}
+.search kbd{position:absolute;right:12px;top:11px;font:600 13px/1 Inter,sans-serif;border:1px solid #ffffff4d;border-radius:6px;padding:4px 7px;opacity:.8;pointer-events:none}
+.search input:focus~kbd{display:none}
+.hbtn{display:flex;align-items:center;gap:8px;height:46px;padding:0 18px;border-radius:999px;border:0;background:var(--sun);color:#1b1600;font-weight:700;cursor:pointer;white-space:nowrap}
+.hbtn svg{width:18px;height:18px}
+.hbtn:hover{filter:brightness(1.05)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:12px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;display:flex;align-items:center;gap:8px;height:42px;padding:0 15px;border-radius:999px;border:1px solid #ffffff30;background:transparent;color:#fff;font-weight:600;cursor:pointer}
+.tab svg{width:18px;height:18px}
+.tab small{opacity:.7;font-weight:500;font-size:13px}
+.tab:hover{background:#ffffff14}
+.tab[aria-pressed=true]{background:#fff;color:var(--brand);border-color:#fff}
+@media(max-width:640px){.bar{flex-wrap:wrap}.search{order:3;flex-basis:100%;max-width:none}.search kbd{display:none}}
+</style>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#all" aria-label="PlayDeck home">
+      <svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#ffcf33"/><path d="M11 12h14a6 6 0 0 1 5.8 7.4l-.9 3.6a2.8 2.8 0 0 1-4.9 1.1L23 22H13l-2 2.1a2.8 2.8 0 0 1-4.9-1.1l-.9-3.6A6 6 0 0 1 11 12z" fill="#0f3d3e"/><path d="M12 15.5v5M9.5 18h5" stroke="#ffcf33" stroke-width="2" stroke-linecap="round"/><circle cx="23.5" cy="16.6" r="1.6" fill="#ff6b57"/><circle cx="26.6" cy="19.6" r="1.6" fill="#ffcf33"/></svg>
+      <span id="siteName">PlayDeck</span>
+    </a>
+    <label class="search" for="q">
+      <span hidden>Search games</span>
+      <input id="q" type="search" placeholder="Search games, e.g. penalty, racing, chess" autocomplete="off" spellcheck="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.6-4.6"/></svg>
+      <kbd>/</kbd>
+    </label>
+    <button class="hbtn" id="surprise" type="button" title="Open a random game">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+      Surprise me
+    </button>
+  </div>
+  <nav class="wrap tabs" id="tabs" aria-label="Game categories"></nav>
+</header>
+
+<style>
+.hero{background:radial-gradient(70% 140% at 90% -10%,#1c6a6b 0,transparent 60%),var(--brand);color:#fff;padding-block:26px 34px}
+.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px}
+.hero h1{font-size:clamp(32px,4.6vw,52px);max-width:16ch}
+.hero p{color:#cfe3e1;max-width:56ch;margin:12px 0 0;font-size:17px}
+.stats{display:flex;gap:10px;flex-wrap:wrap}
+.stat{background:#ffffff14;border-radius:14px;padding:10px 16px;line-height:1.15}
+.stat b{display:block;font:800 26px/1 Outfit,sans-serif;color:var(--sun)}
+.stat span{font-size:13px;color:#cfe3e1}
+.rowhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:28px 0 14px}
+.rowhead h2{font-size:24px}
+.arrows{display:flex;gap:8px}
+.arrows button{width:44px;height:44px;border-radius:50%;border:1px solid currentColor;background:transparent;cursor:pointer;opacity:.75;display:grid;place-items:center}
+.arrows button:hover{opacity:1}
+.arrows svg{width:18px;height:18px}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
+.rail>.card{flex:0 0 clamp(230px,24vw,290px);scroll-snap-align:start}
+</style>
+<section class="hero">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1><span id="nGames">340</span> free games, one click away</h1>
+        <p>Runners, football, racing, .io battles, 2 player duels and brain teasers. Pick a game and it opens on Poki in a new tab, with no downloads and no sign-up.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b id="nCats">9</b><span>categories</span></div>
+        <div class="stat"><b id="nFeat">22</b><span>featured</span></div>
+        <div class="stat"><b id="nFavs">0</b><span>your favorites</span></div>
+      </div>
+    </div>
+    <div class="rowhead">
+      <h2>Featured games</h2>
+      <div class="arrows">
+        <button type="button" data-rail="feat" data-dir="-1" aria-label="Previous featured games"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+        <button type="button" data-rail="feat" data-dir="1" aria-label="Next featured games"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="rail" id="feat" tabindex="0" aria-label="Featured games"></div>
+  </div>
+</section>
+
+<style>
+main{padding-block:30px 60px}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin-bottom:18px}
+.toolbar h2{font-size:clamp(26px,3vw,34px)}
+.sub{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:6px;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:6px;min-height:34px;background:var(--sun);color:#1b1600;border:0;border-radius:999px;padding:4px 12px;font-weight:700;font-size:14px;cursor:pointer}
+.sort{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:14px}
+select{height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 12px;font-size:16px;cursor:pointer}
+.recent{margin-bottom:30px}
+.recent .rowhead{margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:18px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--line);transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 30px -14px #0007}
+.thumb{position:relative;display:block;aspect-ratio:4/3;text-decoration:none;color:#fff;overflow:hidden;background:var(--c);background:radial-gradient(130% 100% at 15% 0%,color-mix(in oklab,var(--c),#fff 26%) 0,var(--c) 52%,color-mix(in oklab,var(--c),#000 32%) 100%)}
+.ico{position:absolute;right:-12%;bottom:-16%;width:68%;color:#fff;opacity:.2;transform:rotate(var(--r))}
+.ico svg{display:block;width:100%;height:auto}
+.ttl{position:absolute;left:14px;right:14px;bottom:12px;font:800 21px/1.05 Outfit,sans-serif;text-shadow:0 2px 12px #0005;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:break-word}
+.play{position:absolute;top:12px;right:12px;background:#fff;color:#0d1b1c;font-weight:700;font-size:13px;border-radius:999px;padding:5px 12px 5px 27px;opacity:0;transform:translateY(-4px);transition:.18s}
+.play::before{content:"";position:absolute;left:12px;top:50%;margin-top:-5px;border-left:9px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.card:hover .play,.thumb:focus-visible .play{opacity:1;transform:none}
+@media(hover:none){.play{opacity:1;transform:none}}
+.flag{position:absolute;top:12px;left:12px;background:var(--sun);color:#1b1600;font-size:12px;font-weight:800;border-radius:6px;padding:3px 8px}
+.info{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px 6px 2px 14px}
+.meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;color:var(--muted);font-weight:500}
+.badge{font-size:12px;font-weight:700;border-radius:6px;padding:1px 6px;background:color-mix(in oklab,var(--c),transparent 80%);color:var(--ink)}
+.fav{width:44px;height:44px;flex:none;display:grid;place-items:center;border:0;background:none;border-radius:50%;color:var(--muted);cursor:pointer}
+.fav:hover{background:color-mix(in oklab,var(--hot),transparent 88%);color:var(--hot)}
+.fav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.fav[aria-pressed=true]{color:var(--hot)}
+.fav[aria-pressed=true] svg{fill:currentColor}
+.tags{display:flex;flex-wrap:wrap;gap:2px 8px;padding:0 14px 12px}
+.tags button{border:0;background:none;padding:4px 0;font-size:13px;color:var(--muted);cursor:pointer}
+.tags button:hover{color:var(--ink);text-decoration:underline}
+.big{background:#ffffff0f;border-color:#ffffff1f}
+.big .thumb{aspect-ratio:16/10}
+.big .ttl{font-size:26px}
+.big .meta,.big .fav{color:#cfe3e1}
+.big .badge{color:#fff;background:#ffffff26}
+.sk{border-radius:18px;aspect-ratio:4/4.1;background:linear-gradient(90deg,var(--line) 20%,var(--card) 50%,var(--line) 80%);background-size:250% 100%;animation:sh 1.3s linear infinite}
+@keyframes sh{to{background-position:-150% 0}}
+.panel{background:var(--card);border:2px dashed var(--line);border-radius:20px;padding:36px 20px;text-align:center}
+.panel h3{font-size:26px;margin-bottom:8px}
+.panel p{color:var(--muted);max-width:56ch;margin:0 auto 18px}
+.panel code{background:var(--bg);padding:2px 6px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:999px;border:0;background:var(--brand);color:#fff;font-weight:700;cursor:pointer}
+.panel.drag{border-color:var(--hot)}
+</style>
+<main class="wrap" id="games">
+  <section class="recent" id="recentBox" hidden>
+    <div class="rowhead">
+      <h2>Recently played</h2>
+      <button class="pill" type="button" id="clearRecent">Clear</button>
+    </div>
+    <div class="rail" id="recent" aria-label="Recently played games"></div>
+  </section>
+
+  <div class="toolbar">
+    <div>
+      <h2 id="resTitle">All games</h2>
+      <div class="sub">
+        <span id="resCount" aria-live="polite">Loading games…</span>
+        <button class="pill" type="button" id="tagPill" hidden aria-label="Remove tag filter"><span id="tagName"></span> ✕</button>
+      </div>
+    </div>
+    <label class="sort" for="sort">Sort
+      <select id="sort">
+        <option value="poki">Popular first</option>
+        <option value="az">A to Z</option>
+        <option value="za">Z to A</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="grid" id="grid">
+    <div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div>
+  </div>
+
+  <div class="panel" id="empty" hidden>
+    <h3 id="emptyTitle">No games found</h3>
+    <p id="emptyText">Try another word, or clear the search and filters.</p>
+    <button class="btn" type="button" id="reset">Show all games</button>
+  </div>
+
+  <div class="panel" id="loadErr" hidden>
+    <h3>Couldn't load the games list</h3>
+    <p>Keep <code>poki-games.json</code> in the same folder as this page and open the page from a website (Netlify, GitHub Pages or a local server). If you opened the file straight from your computer, choose the JSON file here instead:</p>
+    <label class="btn" for="pick">Choose poki-games.json</label>
+    <input id="pick" type="file" accept=".json,application/json" hidden>
+  </div>
+  <noscript><div class="panel"><h3>Turn on JavaScript</h3><p>This page needs JavaScript to show the games.</p></div></noscript>
+</main>
+
+<style>
+footer{background:var(--brand);color:#cfe3e1;font-size:14px;padding-block:28px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+footer b{color:#fff;font:800 18px Outfit,sans-serif}
+footer a{color:var(--sun)}
+</style>
+<footer>
+  <div class="wrap">
+    <span><b>PlayDeck</b> · <span id="footCount">340 games</span> · list updated <span id="footDate">2026-12-19</span></span>
+    <span>Games are hosted and played on <a href="https://poki.com/en" target="_blank" rel="noopener">Poki</a>. Game names belong to their owners.</span>
+  </div>
+</footer>
+
+<script>
+{
+// ---- Settings: change these to rename the site or point to another JSON file ----
+const CONFIG = { json: 'poki-games.json', site: 'PlayDeck' };
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const safeUrl = u => /^https?:\/\//i.test(String(u)) ? String(u) : '#';
+const hash = s => { let h = 5381; for (const ch of String(s)) h = ((h << 5) + h + ch.charCodeAt(0)) >>> 0; return h; };
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+
+const svg = (inner, extra = '') => `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" ${extra}>${inner}</svg>`;
+const STROKE = 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"';
+const ICON = {
+  all: svg('<rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/>'),
+  featured: svg('<path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3-4.6-4.4 6.3-.9z"/>'),
+  favorites: svg('<path d="M12 20.5 4.2 12.9A4.8 4.8 0 0 1 11 6.1l1 1 1-1a4.8 4.8 0 0 1 6.8 6.8z"/>'),
+  action: svg('<path d="M13.5 2 4 14h6.5l-1 8L19 10h-6.5z"/>'),
+  soccer: svg(`<circle cx="12" cy="12" r="9" ${STROKE}/><path d="M12 7.6l3.6 2.6-1.4 4.2H9.8l-1.4-4.2z"/><path d="M12 7.6V3.2M15.6 10.2l4-1.3M14.2 14.4l2.4 3.4M9.8 14.4l-2.4 3.4M8.4 10.2l-4-1.3" ${STROKE} stroke-width="1.6"/>`),
+  sports: svg(`<path d="M6.5 3h11v4.5a5.5 5.5 0 0 1-4.5 5.4V16h3v3.5H8V16h3v-3.1a5.5 5.5 0 0 1-4.5-5.4z"/><path d="M6.5 5H3.5v1.2a3.3 3.3 0 0 0 3.3 3.3M17.5 5h3v1.2a3.3 3.3 0 0 1-3.3 3.3" ${STROKE}/>`),
+  racing: svg('<path fill-rule="evenodd" d="M5.2 10.5 6.8 6.6A2 2 0 0 1 8.6 5.4h6.8a2 2 0 0 1 1.8 1.2l1.6 3.9H20a1 1 0 0 1 1 1V17h-2v1.6a1.6 1.6 0 0 1-3.2 0V17H8.2v1.6a1.6 1.6 0 0 1-3.2 0V17H3v-5.5a1 1 0 0 1 1-1zm2.3 0h9l-1.1-2.9a.6.6 0 0 0-.5-.4H9.1a.6.6 0 0 0-.5.4zM6.8 15.2a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm10.4 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/>'),
+  io: svg(`<circle cx="12" cy="12" r="9" ${STROKE}/><path d="M3 12h18M12 3c3.2 3.3 3.2 14.7 0 18M12 3c-3.2 3.3-3.2 14.7 0 18" ${STROKE} stroke-width="1.7"/>`),
+  'two-player': svg('<circle cx="8" cy="7.5" r="3.3"/><circle cx="16.8" cy="8.6" r="2.8"/><path d="M1.8 19.5a6.2 6.2 0 0 1 12.4 0zM14.2 19.5a7.7 7.7 0 0 0-1.9-5.6 4.9 4.9 0 0 1 9.9 4.6v1z"/>'),
+  puzzle: svg('<path d="M9 4.2a2.2 2.2 0 0 1 4.4 0V5h4a1 1 0 0 1 1 1v4h.8a2.2 2.2 0 0 1 0 4.4h-.8v4a1 1 0 0 1-1 1h-4v-.8a2.2 2.2 0 0 0-4.4 0v.8H5a1 1 0 0 1-1-1v-4h.8a2.2 2.2 0 0 0 0-4.4H4V6a1 1 0 0 1 1-1h4z"/>'),
+  board: svg(`<rect x="3.5" y="3.5" width="17" height="17" rx="4" ${STROKE}/><circle cx="8.3" cy="8.3" r="1.6"/><circle cx="15.7" cy="8.3" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="8.3" cy="15.7" r="1.6"/><circle cx="15.7" cy="15.7" r="1.6"/>`),
+  simulation: svg(`<path d="M5 8.5h14l-1.1 11.5H6.1z"/><path d="M9 8.5V6.8a3 3 0 0 1 6 0v1.7" ${STROKE}/>`),
+  game: svg('<path d="M7 7h10a5 5 0 0 1 4.9 6l-.8 4a2.5 2.5 0 0 1-4.4 1L15 16H9l-1.7 2a2.5 2.5 0 0 1-4.4-1l-.8-4A5 5 0 0 1 7 7z"/>')
+};
+const HEART = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.2 12.9A4.8 4.8 0 0 1 11 6.1l1 1 1-1a4.8 4.8 0 0 1 6.8 6.8z"/></svg>`;
+const HUE = { action: 8, soccer: 146, sports: 30, racing: 352, io: 214, 'two-player': 266, puzzle: 190, board: 26, simulation: 322 };
+
+let DB = null, CAT = {};
+let favs = new Set(store.get('playdeck.favs', []));
+let recent = store.get('playdeck.recent', []);
+const state = { cat: 'all', q: '', tag: '', sort: store.get('playdeck.sort', 'poki') };
+
+const catName = id => CAT[id]?.name || id;
+const color = g => {
+  const k = hash(g.id), base = HUE[g.category] ?? hash(g.category) % 360;
+  const sat = g.category === 'board' ? 42 : 70;
+  return `hsl(${base + (k % 25) - 12} ${sat}% ${38 + (k >> 5) % 14}%)`;
+};
+const badges = g => {
+  const t = g.tags || [], out = [];
+  if (g.category === 'two-player' || t.includes('2-player')) out.push('2P');
+  if (t.includes('multiplayer')) out.push('Online');
+  return out.map(b => `<span class="badge">${b}</span>`).join('');
+};
+
+function card(g, big = false) {
+  const fav = favs.has(g.id);
+  return `<article class="card${big ? ' big' : ''}" style="--c:${color(g)};--r:${hash(g.id) % 40 - 20}deg">
+<a class="thumb" href="${esc(safeUrl(g.url))}" target="_blank" rel="noopener" data-id="${esc(g.id)}" aria-label="Play ${esc(g.title)} (opens in a new tab)">
+<span class="ico">${ICON[g.category] || ICON.game}</span>${big ? '<span class="flag">Featured</span>' : ''}
+<span class="ttl">${esc(g.title)}</span><span class="play">Play</span></a>
+<div class="info"><div class="meta"><span>${esc(catName(g.category))}</span>${badges(g)}</div>
+<button class="fav" type="button" data-fav="${esc(g.id)}" aria-pressed="${fav}" aria-label="${fav ? 'Remove from' : 'Add to'} favorites: ${esc(g.title)}">${HEART}</button></div>
+${big ? '' : `<div class="tags">${(g.tags || []).slice(0, 3).map(t => `<button type="button" data-tag="${esc(t)}">#${esc(t)}</button>`).join('')}</div>`}
+</article>`;
+}
+
+function filtered() {
+  let L = DB.games;
+  if (state.cat === 'featured') L = L.filter(g => g.featured);
+  else if (state.cat === 'favorites') L = L.filter(g => favs.has(g.id));
+  else if (state.cat !== 'all') L = L.filter(g => g.category === state.cat);
+  if (state.tag) L = L.filter(g => (g.tags || []).includes(state.tag));
+  const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+  if (words.length) L = L.filter(g => {
+    const hay = `${g.title} ${(g.tags || []).join(' ')} ${catName(g.category)}`.toLowerCase();
+    return words.every(w => hay.includes(w));
+  });
+  if (state.sort === 'az') L = [...L].sort((a, b) => a.title.localeCompare(b.title));
+  if (state.sort === 'za') L = [...L].sort((a, b) => b.title.localeCompare(a.title));
+  return L;
+}
+
+function buildTabs() {
+  const n = id => id === 'all' ? DB.games.length : id === 'featured' ? DB.games.filter(g => g.featured).length : id === 'favorites' ? favs.size : DB.games.filter(g => g.category === id).length;
+  const tabs = [{ id: 'all', name: 'All games' }, { id: 'featured', name: 'Featured' }, ...DB.categories, { id: 'favorites', name: 'Favorites' }];
+  $('#tabs').innerHTML = tabs.map(t => `<button class="tab" type="button" data-cat="${esc(t.id)}" aria-pressed="${state.cat === t.id}">${ICON[t.id] || ICON.game}${esc(t.name)} <small data-n="${esc(t.id)}">${n(t.id)}</small></button>`).join('');
+}
+
+function render() {
+  const L = filtered();
+  $('#grid').innerHTML = L.map(g => card(g)).join('');
+  const title = state.cat === 'all' ? 'All games' : state.cat === 'featured' ? 'Featured games' : state.cat === 'favorites' ? 'Your favorites' : catName(state.cat);
+  $('#resTitle').textContent = title;
+  $('#resCount').textContent = `${L.length} ${L.length === 1 ? 'game' : 'games'}${state.q ? ` matching “${state.q.trim()}”` : ''}`;
+  $('#tagPill').hidden = !state.tag;
+  $('#tagName').textContent = '#' + state.tag;
+  const emptyFavs = state.cat === 'favorites' && !favs.size;
+  $('#empty').hidden = L.length > 0;
+  $('#emptyTitle').textContent = emptyFavs ? 'No favorites yet' : 'No games found';
+  $('#emptyText').textContent = emptyFavs ? 'Tap the heart on any game to keep it here.' : 'Try another word, or clear the search and filters.';
+  document.querySelectorAll('.tab').forEach(b => b.setAttribute('aria-pressed', b.dataset.cat === state.cat));
+  renderRecent();
+}
+
+function renderRecent() {
+  const show = state.cat === 'all' && !state.q && !state.tag;
+  const games = recent.map(id => DB.games.find(g => g.id === id)).filter(Boolean);
+  $('#recentBox').hidden = !show || !games.length;
+  if (show && games.length) $('#recent').innerHTML = games.map(g => card(g)).join('');
+}
+
+function updateFavUI() {
+  store.set('playdeck.favs', [...favs]);
+  $('#nFavs').textContent = favs.size;
+  const s = document.querySelector('[data-n="favorites"]');
+  if (s) s.textContent = favs.size;
+}
+
+function toggleFav(id) {
+  favs.has(id) ? favs.delete(id) : favs.add(id);
+  const on = favs.has(id), g = DB.games.find(x => x.id === id);
+  document.querySelectorAll(`[data-fav="${CSS.escape(id)}"]`).forEach(b => {
+    b.setAttribute('aria-pressed', on);
+    b.setAttribute('aria-label', `${on ? 'Remove from' : 'Add to'} favorites: ${g ? g.title : id}`);
+  });
+  updateFavUI();
+  if (state.cat === 'favorites') render();
+}
+
+function addRecent(id) {
+  recent = [id, ...recent.filter(x => x !== id)].slice(0, 12);
+  store.set('playdeck.recent', recent);
+  setTimeout(renderRecent, 300);
+}
+
+function setCat(id, push = true) {
+  const valid = id === 'all' || id === 'featured' || id === 'favorites' || CAT[id];
+  state.cat = valid ? id : 'all';
+  if (push) {
+    if (state.cat === 'all') history.replaceState(null, '', location.pathname + location.search);
+    else history.replaceState(null, '', '#' + state.cat);
+  }
+  render();
+}
+
+function init(data) {
+  if (!data || !Array.isArray(data.games)) throw new Error('Not a games list');
+  const games = data.games.filter(g => g && g.id && g.title && g.url);
+  const cats = Array.isArray(data.categories) && data.categories.length
+    ? data.categories
+    : [...new Set(games.map(g => g.category))].map(id => ({ id, name: id }));
+  DB = { meta: data.meta || {}, categories: cats, games };
+  CAT = Object.fromEntries(cats.map(c => [c.id, c]));
+
+  $('#siteName').textContent = CONFIG.site;
+  document.title = `${CONFIG.site} – ${games.length} Free Online Games`;
+  $('#nGames').textContent = games.length;
+  $('#nCats').textContent = cats.length;
+  $('#nFeat').textContent = games.filter(g => g.featured).length;
+  $('#footCount').textContent = `${games.length} games`;
+  if (DB.meta.generatedAt) $('#footDate').textContent = DB.meta.generatedAt;
+  $('#sort').value = state.sort;
+  $('#loadErr').hidden = true;
+
+  const feat = games.filter(g => g.featured);
+  $('#feat').innerHTML = (feat.length ? feat : games.slice(0, 12)).map(g => card(g, true)).join('');
+  buildTabs();
+  updateFavUI();
+  setCat(decodeURIComponent(location.hash.slice(1)) || 'all', false);
+}
+
+function showLoadError() {
+  $('#grid').innerHTML = '';
+  $('#resCount').textContent = 'Games list not loaded';
+  $('#loadErr').hidden = false;
+}
+
+function readFile(file) {
+  const r = new FileReader();
+  r.onload = () => { try { init(JSON.parse(r.result)); } catch (e) { alertBox('That file is not a valid games list.'); } };
+  r.readAsText(file);
+}
+function alertBox(msg) { $('#resCount').textContent = msg; }
+
+// ---- Events ----
+$('#tabs').addEventListener('click', e => {
+  const b = e.target.closest('[data-cat]');
+  if (!b || !DB) return;
+  setCat(b.dataset.cat);
+  b.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
+});
+
+let qTimer;
+$('#q').addEventListener('input', e => {
+  clearTimeout(qTimer);
+  qTimer = setTimeout(() => {
+    state.q = e.target.value;
+    if (DB) render();
+  }, 120);
+});
+$('#q').addEventListener('keydown', e => {
+  if (e.key === 'Escape') { e.target.value = ''; state.q = ''; if (DB) render(); }
+  if (e.key === 'Enter') { e.preventDefault(); document.getElementById('games').scrollIntoView({ behavior: 'smooth' }); }
+});
+addEventListener('keydown', e => {
+  if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); $('#q').focus(); }
+});
+
+$('#sort').addEventListener('change', e => { state.sort = e.target.value; store.set('playdeck.sort', state.sort); if (DB) render(); });
+$('#tagPill').addEventListener('click', () => { state.tag = ''; render(); });
+$('#reset').addEventListener('click', () => {
+  state.q = ''; state.tag = ''; $('#q').value = '';
+  setCat('all');
+});
+$('#clearRecent').addEventListener('click', () => { recent = []; store.set('playdeck.recent', recent); renderRecent(); });
+
+$('#surprise').addEventListener('click', () => {
+  if (!DB) return;
+  const pool = filtered().length ? filtered() : DB.games;
+  const g = pool[Math.floor(Math.random() * pool.length)];
+  addRecent(g.id);
+  window.open(safeUrl(g.url), '_blank', 'noopener');
+});
+
+document.addEventListener('click', e => {
+  const f = e.target.closest('[data-fav]');
+  if (f) { toggleFav(f.dataset.fav); return; }
+  const t = e.target.closest('[data-tag]');
+  if (t) { state.tag = t.dataset.tag; render(); document.getElementById('games').scrollIntoView({ behavior: 'smooth' }); return; }
+  const r = e.target.closest('[data-rail]');
+  if (r) { const el = document.getElementById(r.dataset.rail); el.scrollBy({ left: el.clientWidth * 0.85 * Number(r.dataset.dir), behavior: 'smooth' }); return; }
+  const a = e.target.closest('a[data-id]');
+  if (a) addRecent(a.dataset.id);
+});
+document.addEventListener('auxclick', e => { const a = e.target.closest('a[data-id]'); if (a && e.button === 1) addRecent(a.dataset.id); });
+['feat', 'recent'].forEach(id => document.getElementById(id).addEventListener('keydown', e => {
+  if (e.target !== e.currentTarget) return;
+  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+    e.preventDefault();
+    e.currentTarget.scrollBy({ left: e.currentTarget.clientWidth * 0.85 * (e.key === 'ArrowRight' ? 1 : -1), behavior: 'smooth' });
+  }
+}));
+addEventListener('hashchange', () => { if (DB) setCat(decodeURIComponent(location.hash.slice(1)) || 'all', false); });
+
+$('#pick').addEventListener('change', e => { const f = e.target.files[0]; if (f) readFile(f); });
+const panel = $('#loadErr');
+panel.addEventListener('dragover', e => { e.preventDefault(); panel.classList.add('drag'); });
+panel.addEventListener('dragleave', () => panel.classList.remove('drag'));
+panel.addEventListener('drop', e => { e.preventDefault(); panel.classList.remove('drag'); const f = e.dataTransfer.files[0]; if (f) readFile(f); });
+
+// ---- Start ----
+fetch(CONFIG.json, { cache: 'no-cache' })
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(init)
+  .catch(showLoadError);
+}
+</script>
+</body>
+</html>

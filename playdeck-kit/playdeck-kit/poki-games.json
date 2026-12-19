@@ -1,0 +1,3263 @@
+{
+  "meta": {
+    "title": "Poki Games Library",
+    "description": "A curated index of 340 free browser games on Poki, sorted into 9 categories. Every entry links to the game's own page on poki.com.",
+    "version": "1.0.0",
+    "generatedAt": "2026-12-19",
+    "source": "https://poki.com/en",
+    "totalGames": 340,
+    "featuredCount": 22,
+    "linkFormat": "https://poki.com/en/g/{id}",
+    "notes": [
+      "Links were taken from Poki's own category pages in December 2026.",
+      "Open links in a new tab. Poki games are played on poki.com and are not meant to be embedded on other websites.",
+      "'featured' marks suggested picks for a homepage row.",
+      "Game names and pages belong to Poki and the game developers. This file is only an index of links."
+    ]
+  },
+  "categories": [
+    {
+      "id": "action",
+      "name": "Action",
+      "description": "Runners, platformers, fighting and shooting games.",
+      "pokiUrl": "https://poki.com/en/action",
+      "count": 47
+    },
+    {
+      "id": "soccer",
+      "name": "Football (Soccer)",
+      "description": "Penalty shootouts, free kicks, head soccer and full matches.",
+      "pokiUrl": "https://poki.com/en/soccer",
+      "count": 49
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "description": "Basketball, American football, golf, cricket, tennis and more.",
+      "pokiUrl": "https://poki.com/en/sports",
+      "count": 50
+    },
+    {
+      "id": "racing",
+      "name": "Racing & Cars",
+      "description": "Car, bike, drifting and parking games.",
+      "pokiUrl": "https://poki.com/en/car",
+      "count": 45
+    },
+    {
+      "id": "io",
+      "name": ".io & Online",
+      "description": "Online multiplayer games against real players.",
+      "pokiUrl": "https://poki.com/en/io",
+      "count": 44
+    },
+    {
+      "id": "two-player",
+      "name": "2 Player",
+      "description": "Play with a friend: duels, races and party mini-games.",
+      "pokiUrl": "https://poki.com/en/two-player",
+      "count": 36
+    },
+    {
+      "id": "puzzle",
+      "name": "Puzzle",
+      "description": "Brain teasers, block puzzles, sorting and word games.",
+      "pokiUrl": "https://poki.com/en/puzzle",
+      "count": 50
+    },
+    {
+      "id": "board",
+      "name": "Board & Card",
+      "description": "Chess, checkers, ludo, mahjong and solitaire.",
+      "pokiUrl": "https://poki.com/en/board",
+      "count": 14
+    },
+    {
+      "id": "simulation",
+      "name": "Simulation & Casual",
+      "description": "Shop, cleaning and cooking simulators.",
+      "pokiUrl": "https://poki.com/en/simulation",
+      "count": 5
+    }
+  ],
+  "games": [
+    {
+      "id": "subway-surfers",
+      "title": "Subway Surfers",
+      "url": "https://poki.com/en/g/subway-surfers",
+      "category": "action",
+      "tags": [
+        "running"
+      ],
+      "featured": true
+    },
+    {
+      "id": "annoying-teacher-punch-game",
+      "title": "Annoying Teacher Punch Game",
+      "url": "https://poki.com/en/g/annoying-teacher-punch-game",
+      "category": "action",
+      "tags": [
+        "boxing",
+        "school"
+      ],
+      "featured": true
+    },
+    {
+      "id": "scary-teacher-3d",
+      "title": "Scary Teacher 3D",
+      "url": "https://poki.com/en/g/scary-teacher-3d",
+      "category": "action",
+      "tags": [
+        "school"
+      ],
+      "featured": true
+    },
+    {
+      "id": "stickman-hook",
+      "title": "Stickman Hook",
+      "url": "https://poki.com/en/g/stickman-hook",
+      "category": "action",
+      "tags": [
+        "stickman"
+      ],
+      "featured": true
+    },
+    {
+      "id": "level-devil",
+      "title": "Level Devil",
+      "url": "https://poki.com/en/g/level-devil",
+      "category": "action",
+      "tags": [],
+      "featured": true
+    },
+    {
+      "id": "temple-run-2",
+      "title": "Temple Run 2",
+      "url": "https://poki.com/en/g/temple-run-2",
+      "category": "action",
+      "tags": [
+        "running"
+      ],
+      "featured": true
+    },
+    {
+      "id": "ragdoll-hit",
+      "title": "Ragdoll Hit",
+      "url": "https://poki.com/en/g/ragdoll-hit",
+      "category": "action",
+      "tags": [
+        "2-player",
+        "ragdoll"
+      ],
+      "featured": false
+    },
+    {
+      "id": "stickman-battle",
+      "title": "Stickman Battle",
+      "url": "https://poki.com/en/g/stickman-battle",
+      "category": "action",
+      "tags": [
+        "2-player",
+        "stickman"
+      ],
+      "featured": false
+    },
+    {
+      "id": "temple-run",
+      "title": "Temple Run",
+      "url": "https://poki.com/en/g/temple-run",
+      "category": "action",
+      "tags": [
+        "running"
+      ],
+      "featured": false
+    },
+    {
+      "id": "jetpack-joyride",
+      "title": "Jetpack Joyride",
+      "url": "https://poki.com/en/g/jetpack-joyride",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "stickman-parkour-3",
+      "title": "Stickman Parkour 3",
+      "url": "https://poki.com/en/g/stickman-parkour-3",
+      "category": "action",
+      "tags": [
+        "parkour",
+        "stickman"
+      ],
+      "featured": false
+    },
+    {
+      "id": "red-ball-4",
+      "title": "Red Ball 4",
+      "url": "https://poki.com/en/g/red-ball-4",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "escape-from-school",
+      "title": "Escape From School",
+      "url": "https://poki.com/en/g/escape-from-school",
+      "category": "action",
+      "tags": [
+        "school"
+      ],
+      "featured": false
+    },
+    {
+      "id": "scary-teacher-playtime-adventure",
+      "title": "Scary Teacher PlayTime Adventure",
+      "url": "https://poki.com/en/g/scary-teacher-playtime-adventure",
+      "category": "action",
+      "tags": [
+        "school"
+      ],
+      "featured": false
+    },
+    {
+      "id": "schools-out-the-great-escape",
+      "title": "School's Out",
+      "url": "https://poki.com/en/g/schools-out-the-great-escape",
+      "category": "action",
+      "tags": [
+        "school"
+      ],
+      "featured": false
+    },
+    {
+      "id": "dreadhead-parkour",
+      "title": "Dreadhead Parkour",
+      "url": "https://poki.com/en/g/dreadhead-parkour",
+      "category": "action",
+      "tags": [
+        "parkour"
+      ],
+      "featured": false
+    },
+    {
+      "id": "happy-wheels",
+      "title": "Happy Wheels",
+      "url": "https://poki.com/en/g/happy-wheels",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "worlds-hardest-game",
+      "title": "World's Hardest Game",
+      "url": "https://poki.com/en/g/worlds-hardest-game",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "tank-stars",
+      "title": "Tank Stars",
+      "url": "https://poki.com/en/g/tank-stars",
+      "category": "action",
+      "tags": [
+        "2-player",
+        "tanks"
+      ],
+      "featured": false
+    },
+    {
+      "id": "stickman-fight-ragdoll",
+      "title": "Stickman Fight Ragdoll",
+      "url": "https://poki.com/en/g/stickman-fight-ragdoll",
+      "category": "action",
+      "tags": [
+        "2-player",
+        "ragdoll",
+        "stickman"
+      ],
+      "featured": false
+    },
+    {
+      "id": "raft-wars",
+      "title": "Raft Wars",
+      "url": "https://poki.com/en/g/raft-wars",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "raft-wars-2",
+      "title": "Raft Wars 2",
+      "url": "https://poki.com/en/g/raft-wars-2",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "run-3",
+      "title": "Run 3",
+      "url": "https://poki.com/en/g/run-3",
+      "category": "action",
+      "tags": [
+        "running"
+      ],
+      "featured": false
+    },
+    {
+      "id": "dan-the-man",
+      "title": "Dan The Man",
+      "url": "https://poki.com/en/g/dan-the-man",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "mr-bullet",
+      "title": "Mr Bullet",
+      "url": "https://poki.com/en/g/mr-bullet",
+      "category": "action",
+      "tags": [
+        "shooting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bacon-may-die",
+      "title": "Bacon May Die",
+      "url": "https://poki.com/en/g/bacon-may-die",
+      "category": "action",
+      "tags": [
+        "2-player"
+      ],
+      "featured": false
+    },
+    {
+      "id": "age-of-war",
+      "title": "Age of War",
+      "url": "https://poki.com/en/g/age-of-war",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "hills-of-steel",
+      "title": "Hills of Steel",
+      "url": "https://poki.com/en/g/hills-of-steel",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "johnny-trigger-action-shooter",
+      "title": "Johnny Trigger - Action Shooter",
+      "url": "https://poki.com/en/g/johnny-trigger-action-shooter",
+      "category": "action",
+      "tags": [
+        "shooting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "funny-shooter-2",
+      "title": "Funny Shooter 2",
+      "url": "https://poki.com/en/g/funny-shooter-2",
+      "category": "action",
+      "tags": [
+        "shooting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pro-shooter",
+      "title": "Pro Shooter",
+      "url": "https://poki.com/en/g/pro-shooter",
+      "category": "action",
+      "tags": [
+        "shooting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "stick-defenders",
+      "title": "Stick Defenders",
+      "url": "https://poki.com/en/g/stick-defenders",
+      "category": "action",
+      "tags": [
+        "stickman"
+      ],
+      "featured": false
+    },
+    {
+      "id": "getaway-shootout",
+      "title": "Getaway Shootout",
+      "url": "https://poki.com/en/g/getaway-shootout",
+      "category": "action",
+      "tags": [
+        "2-player",
+        "shooting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "theft-city",
+      "title": "Theft City",
+      "url": "https://poki.com/en/g/theft-city",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "escape-from-spider",
+      "title": "Escape From Spider",
+      "url": "https://poki.com/en/g/escape-from-spider",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "short-life",
+      "title": "Short Life",
+      "url": "https://poki.com/en/g/short-life",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "ninja-slash",
+      "title": "Ninja Slash",
+      "url": "https://poki.com/en/g/ninja-slash",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "samurai-sam",
+      "title": "Samurai Sam",
+      "url": "https://poki.com/en/g/samurai-sam",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "superhot-prototype",
+      "title": "SUPERHOT Prototype",
+      "url": "https://poki.com/en/g/superhot-prototype",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "apple-knight-adventure",
+      "title": "Apple Knight: Adventure",
+      "url": "https://poki.com/en/g/apple-knight-adventure",
+      "category": "action",
+      "tags": [
+        "2-player"
+      ],
+      "featured": false
+    },
+    {
+      "id": "angry-gran-run",
+      "title": "Angry Gran Run",
+      "url": "https://poki.com/en/g/angry-gran-run",
+      "category": "action",
+      "tags": [
+        "running"
+      ],
+      "featured": false
+    },
+    {
+      "id": "fleeing-the-complex",
+      "title": "Fleeing the Complex",
+      "url": "https://poki.com/en/g/fleeing-the-complex",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "bottle-flip",
+      "title": "Bottle Flip",
+      "url": "https://poki.com/en/g/bottle-flip",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "marble-run-3d",
+      "title": "Marble Run 3D",
+      "url": "https://poki.com/en/g/marble-run-3d",
+      "category": "action",
+      "tags": [
+        "2-player",
+        "running"
+      ],
+      "featured": false
+    },
+    {
+      "id": "stickman-run",
+      "title": "Stickman Run",
+      "url": "https://poki.com/en/g/stickman-run",
+      "category": "action",
+      "tags": [
+        "running",
+        "stickman"
+      ],
+      "featured": false
+    },
+    {
+      "id": "rope-man",
+      "title": "Rope Man",
+      "url": "https://poki.com/en/g/rope-man",
+      "category": "action",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "stick-fighter",
+      "title": "Stick Fighter",
+      "url": "https://poki.com/en/g/stick-fighter",
+      "category": "action",
+      "tags": [
+        "2-player",
+        "stickman"
+      ],
+      "featured": false
+    },
+    {
+      "id": "penalty-shooters-2",
+      "title": "Penalty Shooters 2",
+      "url": "https://poki.com/en/g/penalty-shooters-2",
+      "category": "soccer",
+      "tags": [
+        "penalty",
+        "shooting"
+      ],
+      "featured": true
+    },
+    {
+      "id": "football-legends",
+      "title": "Football Legends",
+      "url": "https://poki.com/en/g/football-legends",
+      "category": "soccer",
+      "tags": [
+        "2-player"
+      ],
+      "featured": true
+    },
+    {
+      "id": "soccer-skills-2-world-cup",
+      "title": "Soccer Skills 2 World Cup",
+      "url": "https://poki.com/en/g/soccer-skills-2-world-cup",
+      "category": "soccer",
+      "tags": [],
+      "featured": true
+    },
+    {
+      "id": "heads-arena-soccer-all-stars",
+      "title": "Heads Arena: Soccer All Stars",
+      "url": "https://poki.com/en/g/heads-arena-soccer-all-stars",
+      "category": "soccer",
+      "tags": [
+        "2-player"
+      ],
+      "featured": true
+    },
+    {
+      "id": "super-liquid-soccer",
+      "title": "Super Liquid Soccer",
+      "url": "https://poki.com/en/g/super-liquid-soccer",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "soccer-real",
+      "title": "Soccer REAL",
+      "url": "https://poki.com/en/g/soccer-real",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "soccer-skills-champions-league",
+      "title": "Soccer Skills Champions League",
+      "url": "https://poki.com/en/g/soccer-skills-champions-league",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "goalheads-io",
+      "title": "GoalHeads.io",
+      "url": "https://poki.com/en/g/goalheads-io",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "world-soccer-champions",
+      "title": "World Soccer Champions",
+      "url": "https://poki.com/en/g/world-soccer-champions",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "soccer-skills-world-cup",
+      "title": "Soccer Skills World Cup",
+      "url": "https://poki.com/en/g/soccer-skills-world-cup",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "super-strikers",
+      "title": "Super Strikers",
+      "url": "https://poki.com/en/g/super-strikers",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "rise-eleven",
+      "title": "Rise Eleven",
+      "url": "https://poki.com/en/g/rise-eleven",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "disco-soccer",
+      "title": "Disco Soccer",
+      "url": "https://poki.com/en/g/disco-soccer",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "soccer-uppy",
+      "title": "Soccer Uppy",
+      "url": "https://poki.com/en/g/soccer-uppy",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "no-fault-cup-2026",
+      "title": "No Fault Cup 2026",
+      "url": "https://poki.com/en/g/no-fault-cup-2026",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "a-small-world-cup-multiplayer",
+      "title": "A Small World Cup MULTIPLAYER",
+      "url": "https://poki.com/en/g/a-small-world-cup-multiplayer",
+      "category": "soccer",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "rocket-soccer-derby",
+      "title": "Rocket Soccer Derby",
+      "url": "https://poki.com/en/g/rocket-soccer-derby",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "soccer-baller-life",
+      "title": "Soccer baller life",
+      "url": "https://poki.com/en/g/soccer-baller-life",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "soccer-league",
+      "title": "Soccer League",
+      "url": "https://poki.com/en/g/soccer-league",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "soccer-5",
+      "title": "Soccer 5",
+      "url": "https://poki.com/en/g/soccer-5",
+      "category": "soccer",
+      "tags": [
+        "2-player"
+      ],
+      "featured": false
+    },
+    {
+      "id": "a-small-world-cup-2",
+      "title": "A Small World Cup 2",
+      "url": "https://poki.com/en/g/a-small-world-cup-2",
+      "category": "soccer",
+      "tags": [
+        "2-player"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ragdoll-soccer",
+      "title": "Ragdoll Soccer",
+      "url": "https://poki.com/en/g/ragdoll-soccer",
+      "category": "soccer",
+      "tags": [
+        "2-player",
+        "ragdoll"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kix-dream-soccer",
+      "title": "KiX Dream Soccer",
+      "url": "https://poki.com/en/g/kix-dream-soccer",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "free-kick-screamers",
+      "title": "Free Kick Screamers",
+      "url": "https://poki.com/en/g/free-kick-screamers",
+      "category": "soccer",
+      "tags": [
+        "free-kick"
+      ],
+      "featured": false
+    },
+    {
+      "id": "a-small-world-cup",
+      "title": "A Small World Cup",
+      "url": "https://poki.com/en/g/a-small-world-cup",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "soccer-skills-euro-cup",
+      "title": "Soccer Skills Euro Cup",
+      "url": "https://poki.com/en/g/soccer-skills-euro-cup",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "pro-referee-simulator",
+      "title": "Pro Referee Simulator",
+      "url": "https://poki.com/en/g/pro-referee-simulator",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "goal-gang",
+      "title": "Goal Gang",
+      "url": "https://poki.com/en/g/goal-gang",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "penalty-challenge",
+      "title": "Penalty Challenge",
+      "url": "https://poki.com/en/g/penalty-challenge",
+      "category": "soccer",
+      "tags": [
+        "penalty"
+      ],
+      "featured": false
+    },
+    {
+      "id": "penalty-shooters-x",
+      "title": "Penalty Shooters X",
+      "url": "https://poki.com/en/g/penalty-shooters-x",
+      "category": "soccer",
+      "tags": [
+        "penalty",
+        "shooting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "squad-goals",
+      "title": "Squad Goals",
+      "url": "https://poki.com/en/g/squad-goals",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "penalty-shooters",
+      "title": "Penalty Shooters",
+      "url": "https://poki.com/en/g/penalty-shooters",
+      "category": "soccer",
+      "tags": [
+        "penalty",
+        "shooting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "blumgi-soccer",
+      "title": "Blumgi Soccer",
+      "url": "https://poki.com/en/g/blumgi-soccer",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "penalty-rivals",
+      "title": "Penalty Rivals",
+      "url": "https://poki.com/en/g/penalty-rivals",
+      "category": "soccer",
+      "tags": [
+        "penalty"
+      ],
+      "featured": false
+    },
+    {
+      "id": "sling-star-kick",
+      "title": "Sling Star Kick",
+      "url": "https://poki.com/en/g/sling-star-kick",
+      "category": "soccer",
+      "tags": [
+        "free-kick"
+      ],
+      "featured": false
+    },
+    {
+      "id": "foot-chinko",
+      "title": "Foot Chinko",
+      "url": "https://poki.com/en/g/foot-chinko",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "football-masters",
+      "title": "Football Masters",
+      "url": "https://poki.com/en/g/football-masters",
+      "category": "soccer",
+      "tags": [
+        "2-player"
+      ],
+      "featured": false
+    },
+    {
+      "id": "infinite-soccer",
+      "title": "Infinite Soccer",
+      "url": "https://poki.com/en/g/infinite-soccer",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "flick-goal",
+      "title": "Flick Goal",
+      "url": "https://poki.com/en/g/flick-goal",
+      "category": "soccer",
+      "tags": [
+        "free-kick"
+      ],
+      "featured": false
+    },
+    {
+      "id": "the-real-juggle",
+      "title": "The Real Juggle",
+      "url": "https://poki.com/en/g/the-real-juggle",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "sling-world-cup",
+      "title": "Sling World Cup",
+      "url": "https://poki.com/en/g/sling-world-cup",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "free-kick-shooter",
+      "title": "Free Kick Shooter",
+      "url": "https://poki.com/en/g/free-kick-shooter",
+      "category": "soccer",
+      "tags": [
+        "free-kick",
+        "shooting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "euro-kick-tournament",
+      "title": "Euro Kick Tournament",
+      "url": "https://poki.com/en/g/euro-kick-tournament",
+      "category": "soccer",
+      "tags": [
+        "free-kick"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bumper-cars-soccer",
+      "title": "Bumper Cars Soccer",
+      "url": "https://poki.com/en/g/bumper-cars-soccer",
+      "category": "soccer",
+      "tags": [
+        "2-player"
+      ],
+      "featured": false
+    },
+    {
+      "id": "foosball",
+      "title": "Foosball",
+      "url": "https://poki.com/en/g/foosball",
+      "category": "soccer",
+      "tags": [
+        "2-player"
+      ],
+      "featured": false
+    },
+    {
+      "id": "penalty-superstar",
+      "title": "Penalty Superstar",
+      "url": "https://poki.com/en/g/penalty-superstar",
+      "category": "soccer",
+      "tags": [
+        "penalty"
+      ],
+      "featured": false
+    },
+    {
+      "id": "footyzag",
+      "title": "FootyZag",
+      "url": "https://poki.com/en/g/footyzag",
+      "category": "soccer",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "penalty-wild-cards",
+      "title": "Penalty Wild Cards",
+      "url": "https://poki.com/en/g/penalty-wild-cards",
+      "category": "soccer",
+      "tags": [
+        "penalty"
+      ],
+      "featured": false
+    },
+    {
+      "id": "penalty-kicks",
+      "title": "Penalty Kicks",
+      "url": "https://poki.com/en/g/penalty-kicks",
+      "category": "soccer",
+      "tags": [
+        "penalty"
+      ],
+      "featured": false
+    },
+    {
+      "id": "retro-bowl",
+      "title": "Retro Bowl",
+      "url": "https://poki.com/en/g/retro-bowl",
+      "category": "sports",
+      "tags": [
+        "american-football"
+      ],
+      "featured": true
+    },
+    {
+      "id": "basketball-stars",
+      "title": "Basketball Stars",
+      "url": "https://poki.com/en/g/basketball-stars",
+      "category": "sports",
+      "tags": [
+        "2-player",
+        "basketball"
+      ],
+      "featured": true
+    },
+    {
+      "id": "speed-stars",
+      "title": "Speed Stars",
+      "url": "https://poki.com/en/g/speed-stars",
+      "category": "sports",
+      "tags": [
+        "running"
+      ],
+      "featured": false
+    },
+    {
+      "id": "basketball-real",
+      "title": "Basketball REAL",
+      "url": "https://poki.com/en/g/basketball-real",
+      "category": "sports",
+      "tags": [
+        "basketball"
+      ],
+      "featured": false
+    },
+    {
+      "id": "american-football-real",
+      "title": "American Football REAL",
+      "url": "https://poki.com/en/g/american-football-real",
+      "category": "sports",
+      "tags": [
+        "american-football"
+      ],
+      "featured": false
+    },
+    {
+      "id": "retro-bowl-college",
+      "title": "Retro Bowl College",
+      "url": "https://poki.com/en/g/retro-bowl-college",
+      "category": "sports",
+      "tags": [
+        "american-football"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4th-and-goal-2026",
+      "title": "4th and Goal 2026",
+      "url": "https://poki.com/en/g/4th-and-goal-2026",
+      "category": "sports",
+      "tags": [
+        "american-football"
+      ],
+      "featured": false
+    },
+    {
+      "id": "cricket-premier-league",
+      "title": "Cricket Premier League",
+      "url": "https://poki.com/en/g/cricket-premier-league",
+      "category": "sports",
+      "tags": [
+        "cricket"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pong-goal",
+      "title": "Pong Goal",
+      "url": "https://poki.com/en/g/pong-goal",
+      "category": "sports",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "dunkers-2",
+      "title": "Dunkers 2",
+      "url": "https://poki.com/en/g/dunkers-2",
+      "category": "sports",
+      "tags": [
+        "basketball"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ragdoll-football",
+      "title": "Ragdoll Football",
+      "url": "https://poki.com/en/g/ragdoll-football",
+      "category": "sports",
+      "tags": [
+        "american-football",
+        "ragdoll"
+      ],
+      "featured": false
+    },
+    {
+      "id": "basketball-superstars",
+      "title": "Basketball Superstars",
+      "url": "https://poki.com/en/g/basketball-superstars",
+      "category": "sports",
+      "tags": [
+        "basketball"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kingz-pool-online",
+      "title": "Kingz Pool Online",
+      "url": "https://poki.com/en/g/kingz-pool-online",
+      "category": "sports",
+      "tags": [
+        "multiplayer",
+        "pool"
+      ],
+      "featured": false
+    },
+    {
+      "id": "disc-smash",
+      "title": "Disc Smash",
+      "url": "https://poki.com/en/g/disc-smash",
+      "category": "sports",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "flat-baseball",
+      "title": "Flat Baseball",
+      "url": "https://poki.com/en/g/flat-baseball",
+      "category": "sports",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "big-shot-boxing",
+      "title": "Big Shot Boxing",
+      "url": "https://poki.com/en/g/big-shot-boxing",
+      "category": "sports",
+      "tags": [
+        "boxing"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ping-pong-go",
+      "title": "Ping Pong Go!",
+      "url": "https://poki.com/en/g/ping-pong-go",
+      "category": "sports",
+      "tags": [
+        "racket-sports"
+      ],
+      "featured": false
+    },
+    {
+      "id": "air-hockey-championship-deluxe",
+      "title": "Air Hockey Championship Deluxe",
+      "url": "https://poki.com/en/g/air-hockey-championship-deluxe",
+      "category": "sports",
+      "tags": [
+        "hockey"
+      ],
+      "featured": false
+    },
+    {
+      "id": "free-skate",
+      "title": "Free Skate",
+      "url": "https://poki.com/en/g/free-skate",
+      "category": "sports",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "basketball-legends-2020",
+      "title": "Basketball Legends 2020",
+      "url": "https://poki.com/en/g/basketball-legends-2020",
+      "category": "sports",
+      "tags": [
+        "2-player",
+        "basketball"
+      ],
+      "featured": false
+    },
+    {
+      "id": "hockey-taka",
+      "title": "Hockey Taka",
+      "url": "https://poki.com/en/g/hockey-taka",
+      "category": "sports",
+      "tags": [
+        "hockey"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tennis-masters",
+      "title": "Tennis Masters",
+      "url": "https://poki.com/en/g/tennis-masters",
+      "category": "sports",
+      "tags": [
+        "2-player",
+        "racket-sports"
+      ],
+      "featured": false
+    },
+    {
+      "id": "first-and-ten",
+      "title": "First and Ten",
+      "url": "https://poki.com/en/g/first-and-ten",
+      "category": "sports",
+      "tags": [
+        "american-football"
+      ],
+      "featured": false
+    },
+    {
+      "id": "100-meters-race",
+      "title": "100 Metres Race",
+      "url": "https://poki.com/en/g/100-meters-race",
+      "category": "sports",
+      "tags": [
+        "running"
+      ],
+      "featured": false
+    },
+    {
+      "id": "snow-riders",
+      "title": "Snow Riders",
+      "url": "https://poki.com/en/g/snow-riders",
+      "category": "sports",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "rowdy-city-wrestling",
+      "title": "Rowdy City Wrestling",
+      "url": "https://poki.com/en/g/rowdy-city-wrestling",
+      "category": "sports",
+      "tags": [
+        "wrestling"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bouncy-basketball",
+      "title": "Bouncy Basketball",
+      "url": "https://poki.com/en/g/bouncy-basketball",
+      "category": "sports",
+      "tags": [
+        "2-player",
+        "basketball"
+      ],
+      "featured": false
+    },
+    {
+      "id": "classic-bowling",
+      "title": "Classic Bowling",
+      "url": "https://poki.com/en/g/classic-bowling",
+      "category": "sports",
+      "tags": [
+        "bowling"
+      ],
+      "featured": false
+    },
+    {
+      "id": "qwop",
+      "title": "QWOP",
+      "url": "https://poki.com/en/g/qwop",
+      "category": "sports",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "wrassling",
+      "title": "Wrassling",
+      "url": "https://poki.com/en/g/wrassling",
+      "category": "sports",
+      "tags": [
+        "2-player",
+        "wrestling"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tiny-fishing",
+      "title": "Tiny Fishing",
+      "url": "https://poki.com/en/g/tiny-fishing",
+      "category": "sports",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "golf-champions",
+      "title": "Golf Champions",
+      "url": "https://poki.com/en/g/golf-champions",
+      "category": "sports",
+      "tags": [
+        "golf"
+      ],
+      "featured": false
+    },
+    {
+      "id": "touchdowners",
+      "title": "Touchdowners",
+      "url": "https://poki.com/en/g/touchdowners",
+      "category": "sports",
+      "tags": [
+        "2-player",
+        "american-football"
+      ],
+      "featured": false
+    },
+    {
+      "id": "little-master-cricket",
+      "title": "Little Master Cricket",
+      "url": "https://poki.com/en/g/little-master-cricket",
+      "category": "sports",
+      "tags": [
+        "cricket"
+      ],
+      "featured": false
+    },
+    {
+      "id": "power-badminton",
+      "title": "Power Badminton",
+      "url": "https://poki.com/en/g/power-badminton",
+      "category": "sports",
+      "tags": [
+        "racket-sports"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pool",
+      "title": "Pool",
+      "url": "https://poki.com/en/g/pool",
+      "category": "sports",
+      "tags": [
+        "pool"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bowling-champion",
+      "title": "Bowling Champion",
+      "url": "https://poki.com/en/g/bowling-champion",
+      "category": "sports",
+      "tags": [
+        "bowling"
+      ],
+      "featured": false
+    },
+    {
+      "id": "rugby-rush",
+      "title": "Rugby Rush",
+      "url": "https://poki.com/en/g/rugby-rush",
+      "category": "sports",
+      "tags": [
+        "american-football"
+      ],
+      "featured": false
+    },
+    {
+      "id": "battle-golf",
+      "title": "Battle Golf",
+      "url": "https://poki.com/en/g/battle-golf",
+      "category": "sports",
+      "tags": [
+        "2-player",
+        "golf"
+      ],
+      "featured": false
+    },
+    {
+      "id": "basket-champs",
+      "title": "Basket Champs",
+      "url": "https://poki.com/en/g/basket-champs",
+      "category": "sports",
+      "tags": [
+        "basketball"
+      ],
+      "featured": false
+    },
+    {
+      "id": "hockeystars",
+      "title": "Hockey Stars",
+      "url": "https://poki.com/en/g/hockeystars",
+      "category": "sports",
+      "tags": [
+        "2-player",
+        "hockey"
+      ],
+      "featured": false
+    },
+    {
+      "id": "street-ball-jam",
+      "title": "Street Ball Jam",
+      "url": "https://poki.com/en/g/street-ball-jam",
+      "category": "sports",
+      "tags": [
+        "basketball"
+      ],
+      "featured": false
+    },
+    {
+      "id": "swimming-pro",
+      "title": "Swimming Pro",
+      "url": "https://poki.com/en/g/swimming-pro",
+      "category": "sports",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "court-kings-3d",
+      "title": "Court Kings 3D",
+      "url": "https://poki.com/en/g/court-kings-3d",
+      "category": "sports",
+      "tags": [
+        "2-player",
+        "basketball"
+      ],
+      "featured": false
+    },
+    {
+      "id": "animals-volleyball",
+      "title": "Animals Volleyball",
+      "url": "https://poki.com/en/g/animals-volleyball",
+      "category": "sports",
+      "tags": [
+        "2-player",
+        "volleyball"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pixel-volley",
+      "title": "Pixel Volley",
+      "url": "https://poki.com/en/g/pixel-volley",
+      "category": "sports",
+      "tags": [
+        "2-player",
+        "volleyball"
+      ],
+      "featured": false
+    },
+    {
+      "id": "100-golf",
+      "title": "100% Golf",
+      "url": "https://poki.com/en/g/100-golf",
+      "category": "sports",
+      "tags": [
+        "golf"
+      ],
+      "featured": false
+    },
+    {
+      "id": "cricket-world-cup",
+      "title": "Cricket World Cup",
+      "url": "https://poki.com/en/g/cricket-world-cup",
+      "category": "sports",
+      "tags": [
+        "cricket"
+      ],
+      "featured": false
+    },
+    {
+      "id": "golf-zero",
+      "title": "Golf Zero",
+      "url": "https://poki.com/en/g/golf-zero",
+      "category": "sports",
+      "tags": [
+        "golf"
+      ],
+      "featured": false
+    },
+    {
+      "id": "dunkers",
+      "title": "Dunkers",
+      "url": "https://poki.com/en/g/dunkers",
+      "category": "sports",
+      "tags": [
+        "2-player",
+        "basketball"
+      ],
+      "featured": false
+    },
+    {
+      "id": "drift-boss",
+      "title": "Drift Boss",
+      "url": "https://poki.com/en/g/drift-boss",
+      "category": "racing",
+      "tags": [
+        "drifting"
+      ],
+      "featured": true
+    },
+    {
+      "id": "moto-x3m",
+      "title": "Moto X3M",
+      "url": "https://poki.com/en/g/moto-x3m",
+      "category": "racing",
+      "tags": [
+        "bikes"
+      ],
+      "featured": true
+    },
+    {
+      "id": "smash-karts",
+      "title": "Smash Karts",
+      "url": "https://poki.com/en/g/smash-karts",
+      "category": "racing",
+      "tags": [],
+      "featured": true
+    },
+    {
+      "id": "real-bus-driving",
+      "title": "Real Bus Driving",
+      "url": "https://poki.com/en/g/real-bus-driving",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "speedway-racing",
+      "title": "Speedway Racing",
+      "url": "https://poki.com/en/g/speedway-racing",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "drive-mad",
+      "title": "Drive Mad",
+      "url": "https://poki.com/en/g/drive-mad",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "ramp-car-chase",
+      "title": "Ramp Car Chase",
+      "url": "https://poki.com/en/g/ramp-car-chase",
+      "category": "racing",
+      "tags": [
+        "stunts"
+      ],
+      "featured": false
+    },
+    {
+      "id": "supercars-city",
+      "title": "Supercars City",
+      "url": "https://poki.com/en/g/supercars-city",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "blacktop-police-chase",
+      "title": "Blacktop Police Chase",
+      "url": "https://poki.com/en/g/blacktop-police-chase",
+      "category": "racing",
+      "tags": [
+        "2-player",
+        "police"
+      ],
+      "featured": false
+    },
+    {
+      "id": "mr-racer-car-racing",
+      "title": "MR RACER - Car Racing",
+      "url": "https://poki.com/en/g/mr-racer-car-racing",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "crazy-cars",
+      "title": "Crazy Cars",
+      "url": "https://poki.com/en/g/crazy-cars",
+      "category": "racing",
+      "tags": [
+        "2-player"
+      ],
+      "featured": false
+    },
+    {
+      "id": "overtake-pursuit",
+      "title": "Overtake Pursuit",
+      "url": "https://poki.com/en/g/overtake-pursuit",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "redline-city-cars",
+      "title": "Redline City Cars",
+      "url": "https://poki.com/en/g/redline-city-cars",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "getaway-rush",
+      "title": "Getaway Rush",
+      "url": "https://poki.com/en/g/getaway-rush",
+      "category": "racing",
+      "tags": [
+        "2-player"
+      ],
+      "featured": false
+    },
+    {
+      "id": "school-bus-rush",
+      "title": "School Bus Rush!",
+      "url": "https://poki.com/en/g/school-bus-rush",
+      "category": "racing",
+      "tags": [
+        "school"
+      ],
+      "featured": false
+    },
+    {
+      "id": "rally-drift-b3573c8f",
+      "title": "Rally Drift",
+      "url": "https://poki.com/en/g/rally-drift-b3573c8f",
+      "category": "racing",
+      "tags": [
+        "drifting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "city-car-driving-stunt-master",
+      "title": "City Car Driving: Stunt Master",
+      "url": "https://poki.com/en/g/city-car-driving-stunt-master",
+      "category": "racing",
+      "tags": [
+        "stunts"
+      ],
+      "featured": false
+    },
+    {
+      "id": "nsr-street-car-racing",
+      "title": "NSR Street Car Racing",
+      "url": "https://poki.com/en/g/nsr-street-car-racing",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "top-speed-3d",
+      "title": "Top Speed 3D",
+      "url": "https://poki.com/en/g/top-speed-3d",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "hill-climb-racing-lite",
+      "title": "Hill Climb Racing Lite",
+      "url": "https://poki.com/en/g/hill-climb-racing-lite",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "supercar-legends",
+      "title": "Supercar Legends",
+      "url": "https://poki.com/en/g/supercar-legends",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "stunt-car-extreme",
+      "title": "Stunt Car Extreme",
+      "url": "https://poki.com/en/g/stunt-car-extreme",
+      "category": "racing",
+      "tags": [
+        "stunts"
+      ],
+      "featured": false
+    },
+    {
+      "id": "burnout-drift-hilltop",
+      "title": "Burnout Drift: Hilltop",
+      "url": "https://poki.com/en/g/burnout-drift-hilltop",
+      "category": "racing",
+      "tags": [
+        "drifting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "demolition-derby-crash-racing",
+      "title": "Demolition Derby Crash Racing",
+      "url": "https://poki.com/en/g/demolition-derby-crash-racing",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "nitro-car-racing",
+      "title": "Nitro Car Racing",
+      "url": "https://poki.com/en/g/nitro-car-racing",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "polytrack",
+      "title": "PolyTrack",
+      "url": "https://poki.com/en/g/polytrack",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "sling-drift",
+      "title": "Sling Drift",
+      "url": "https://poki.com/en/g/sling-drift",
+      "category": "racing",
+      "tags": [
+        "drifting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "stunt-car-challenge-3",
+      "title": "Stunt Car Challenge 3",
+      "url": "https://poki.com/en/g/stunt-car-challenge-3",
+      "category": "racing",
+      "tags": [
+        "stunts"
+      ],
+      "featured": false
+    },
+    {
+      "id": "3d-car-simulator",
+      "title": "3D Car Simulator",
+      "url": "https://poki.com/en/g/3d-car-simulator",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "extreme-car-parking",
+      "title": "Extreme Car Parking!",
+      "url": "https://poki.com/en/g/extreme-car-parking",
+      "category": "racing",
+      "tags": [
+        "parking"
+      ],
+      "featured": false
+    },
+    {
+      "id": "police-vs-thief",
+      "title": "Police vs Thief",
+      "url": "https://poki.com/en/g/police-vs-thief",
+      "category": "racing",
+      "tags": [
+        "2-player",
+        "police"
+      ],
+      "featured": false
+    },
+    {
+      "id": "zombie-derby",
+      "title": "Zombie Derby",
+      "url": "https://poki.com/en/g/zombie-derby",
+      "category": "racing",
+      "tags": [
+        "zombie"
+      ],
+      "featured": false
+    },
+    {
+      "id": "zombie-derby-2",
+      "title": "Zombie Derby 2",
+      "url": "https://poki.com/en/g/zombie-derby-2",
+      "category": "racing",
+      "tags": [
+        "zombie"
+      ],
+      "featured": false
+    },
+    {
+      "id": "parking-fury-3d",
+      "title": "Parking Fury 3D",
+      "url": "https://poki.com/en/g/parking-fury-3d",
+      "category": "racing",
+      "tags": [
+        "parking"
+      ],
+      "featured": false
+    },
+    {
+      "id": "midnight-drive",
+      "title": "Midnight Drive",
+      "url": "https://poki.com/en/g/midnight-drive",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "car-parking-school",
+      "title": "Car Parking School",
+      "url": "https://poki.com/en/g/car-parking-school",
+      "category": "racing",
+      "tags": [
+        "parking",
+        "school"
+      ],
+      "featured": false
+    },
+    {
+      "id": "3d-arena-racing",
+      "title": "3D Arena Racing",
+      "url": "https://poki.com/en/g/3d-arena-racing",
+      "category": "racing",
+      "tags": [
+        "2-player"
+      ],
+      "featured": false
+    },
+    {
+      "id": "eggy-car",
+      "title": "Eggy Car",
+      "url": "https://poki.com/en/g/eggy-car",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "super-tunnel-rush",
+      "title": "Super Tunnel Rush",
+      "url": "https://poki.com/en/g/super-tunnel-rush",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "mad-skills-rallycross",
+      "title": "Mad Skills Rallycross",
+      "url": "https://poki.com/en/g/mad-skills-rallycross",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "mad-skills-motocross-2",
+      "title": "Mad Skills Motocross 2",
+      "url": "https://poki.com/en/g/mad-skills-motocross-2",
+      "category": "racing",
+      "tags": [
+        "bikes"
+      ],
+      "featured": false
+    },
+    {
+      "id": "drift-hunters",
+      "title": "Drift Hunters",
+      "url": "https://poki.com/en/g/drift-hunters",
+      "category": "racing",
+      "tags": [
+        "drifting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "2-player-city-racing",
+      "title": "2 Player City Racing",
+      "url": "https://poki.com/en/g/2-player-city-racing",
+      "category": "racing",
+      "tags": [
+        "2-player"
+      ],
+      "featured": false
+    },
+    {
+      "id": "burnin-rubber-5-xs",
+      "title": "Burnin' Rubber 5 XS",
+      "url": "https://poki.com/en/g/burnin-rubber-5-xs",
+      "category": "racing",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "cyber-cars-punk-racing",
+      "title": "Cyber Cars Punk Racing",
+      "url": "https://poki.com/en/g/cyber-cars-punk-racing",
+      "category": "racing",
+      "tags": [
+        "2-player"
+      ],
+      "featured": false
+    },
+    {
+      "id": "steal-a-brainrot",
+      "title": "Steal a Brainrot",
+      "url": "https://poki.com/en/g/steal-a-brainrot",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": true
+    },
+    {
+      "id": "paperio-2",
+      "title": "Paper.io 2",
+      "url": "https://poki.com/en/g/paperio-2",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": true
+    },
+    {
+      "id": "minefun-io",
+      "title": "MineFun.io",
+      "url": "https://poki.com/en/g/minefun-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "hole-io",
+      "title": "Hole.io",
+      "url": "https://poki.com/en/g/hole-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "monkey-tag-io",
+      "title": "Monkey Tag IO",
+      "url": "https://poki.com/en/g/monkey-tag-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "snake-2048",
+      "title": "Snake 2048",
+      "url": "https://poki.com/en/g/snake-2048",
+      "category": "io",
+      "tags": [
+        "merge",
+        "multiplayer",
+        "snake"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kingsclash-io",
+      "title": "kingsclash.io",
+      "url": "https://poki.com/en/g/kingsclash-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "crown-hunters",
+      "title": "CROWN HUNTERS",
+      "url": "https://poki.com/en/g/crown-hunters",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "goober-battle-multiplayer",
+      "title": "Goober Battle: Multiplayer",
+      "url": "https://poki.com/en/g/goober-battle-multiplayer",
+      "category": "io",
+      "tags": [
+        "2-player",
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "snake-vs-worms",
+      "title": "Snake vs Worms",
+      "url": "https://poki.com/en/g/snake-vs-worms",
+      "category": "io",
+      "tags": [
+        "multiplayer",
+        "snake"
+      ],
+      "featured": false
+    },
+    {
+      "id": "sprint-league",
+      "title": "Sprint League",
+      "url": "https://poki.com/en/g/sprint-league",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "hide-and-paint",
+      "title": "Hide and Paint",
+      "url": "https://poki.com/en/g/hide-and-paint",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "snake-is-mlg-edition",
+      "title": "Snake.is MLG Edition",
+      "url": "https://poki.com/en/g/snake-is-mlg-edition",
+      "category": "io",
+      "tags": [
+        "multiplayer",
+        "snake"
+      ],
+      "featured": false
+    },
+    {
+      "id": "yohoho-io",
+      "title": "YoHoHo.io",
+      "url": "https://poki.com/en/g/yohoho-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ducklings-io",
+      "title": "Ducklings.io",
+      "url": "https://poki.com/en/g/ducklings-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "repuls-io",
+      "title": "Repuls.io",
+      "url": "https://poki.com/en/g/repuls-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "vectaria-io",
+      "title": "Vectaria.io",
+      "url": "https://poki.com/en/g/vectaria-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bugs-io",
+      "title": "Bugs.io",
+      "url": "https://poki.com/en/g/bugs-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "flyordie-io",
+      "title": "EvoWorld io (FlyOrDie io)",
+      "url": "https://poki.com/en/g/flyordie-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "sushi-party-io",
+      "title": "Sushi Party",
+      "url": "https://poki.com/en/g/sushi-party-io",
+      "category": "io",
+      "tags": [
+        "2-player",
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "shipo-io",
+      "title": "Shipo.io",
+      "url": "https://poki.com/en/g/shipo-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "superbrawl",
+      "title": "SuperBrawl",
+      "url": "https://poki.com/en/g/superbrawl",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "hide-and-smash",
+      "title": "Hide and Smash",
+      "url": "https://poki.com/en/g/hide-and-smash",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "nuggetroyale-io",
+      "title": "Nugget Royale",
+      "url": "https://poki.com/en/g/nuggetroyale-io",
+      "category": "io",
+      "tags": [
+        "2-player",
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "narrow-one",
+      "title": "Narrow.One",
+      "url": "https://poki.com/en/g/narrow-one",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "you-monster",
+      "title": "You Monster!",
+      "url": "https://poki.com/en/g/you-monster",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "fishing-league",
+      "title": "Fishing League",
+      "url": "https://poki.com/en/g/fishing-league",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bulletz-io",
+      "title": "bulletz.io",
+      "url": "https://poki.com/en/g/bulletz-io",
+      "category": "io",
+      "tags": [
+        "multiplayer",
+        "shooting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "golfparty-io",
+      "title": "Golfparty.io",
+      "url": "https://poki.com/en/g/golfparty-io",
+      "category": "io",
+      "tags": [
+        "golf",
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "magicland-io",
+      "title": "MagicLand.io",
+      "url": "https://poki.com/en/g/magicland-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "rumble-rush",
+      "title": "Rumble Rush",
+      "url": "https://poki.com/en/g/rumble-rush",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tribals-io",
+      "title": "Tribals.io",
+      "url": "https://poki.com/en/g/tribals-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "cubevalleyio",
+      "title": "Cubevalley.io",
+      "url": "https://poki.com/en/g/cubevalleyio",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "invaders-io",
+      "title": "Invaders.io",
+      "url": "https://poki.com/en/g/invaders-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "heist-io",
+      "title": "HEIST.IO",
+      "url": "https://poki.com/en/g/heist-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pool-merge-io",
+      "title": "Pool Merge Io",
+      "url": "https://poki.com/en/g/pool-merge-io",
+      "category": "io",
+      "tags": [
+        "merge",
+        "multiplayer",
+        "pool"
+      ],
+      "featured": false
+    },
+    {
+      "id": "cryzen-io",
+      "title": "Cryzen.io",
+      "url": "https://poki.com/en/g/cryzen-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "sharkio",
+      "title": "Shark.io",
+      "url": "https://poki.com/en/g/sharkio",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "lurkers-io",
+      "title": "Lurkers.io",
+      "url": "https://poki.com/en/g/lurkers-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "warbrokers-io",
+      "title": "Warbrokers.io",
+      "url": "https://poki.com/en/g/warbrokers-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "nightpoint-io",
+      "title": "Nightpoint.io",
+      "url": "https://poki.com/en/g/nightpoint-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "venge-io",
+      "title": "Venge.io",
+      "url": "https://poki.com/en/g/venge-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tanko-io",
+      "title": "Tanko.io",
+      "url": "https://poki.com/en/g/tanko-io",
+      "category": "io",
+      "tags": [
+        "multiplayer",
+        "tanks"
+      ],
+      "featured": false
+    },
+    {
+      "id": "deadrise-io",
+      "title": "Deadrise.io",
+      "url": "https://poki.com/en/g/deadrise-io",
+      "category": "io",
+      "tags": [
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "12-minibattles",
+      "title": "12 MiniBattles",
+      "url": "https://poki.com/en/g/12-minibattles",
+      "category": "two-player",
+      "tags": [],
+      "featured": true
+    },
+    {
+      "id": "tag",
+      "title": "Tag",
+      "url": "https://poki.com/en/g/tag",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "tag-2",
+      "title": "Tag 2",
+      "url": "https://poki.com/en/g/tag-2",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "temple-of-boom",
+      "title": "Temple of Boom",
+      "url": "https://poki.com/en/g/temple-of-boom",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "house-of-hazards",
+      "title": "House of Hazards",
+      "url": "https://poki.com/en/g/house-of-hazards",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "12-mini-battles-2",
+      "title": "12 Mini Battles 2",
+      "url": "https://poki.com/en/g/12-mini-battles-2",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "minibattles",
+      "title": "MiniBattles",
+      "url": "https://poki.com/en/g/minibattles",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "pets-park",
+      "title": "Pets Park",
+      "url": "https://poki.com/en/g/pets-park",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "apple-knight-grand-prix",
+      "title": "Apple Knight: Grand Prix",
+      "url": "https://poki.com/en/g/apple-knight-grand-prix",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "stick-rush",
+      "title": "Stick Rush",
+      "url": "https://poki.com/en/g/stick-rush",
+      "category": "two-player",
+      "tags": [
+        "stickman"
+      ],
+      "featured": false
+    },
+    {
+      "id": "fish-eat-fish",
+      "title": "Fish Eat Fish",
+      "url": "https://poki.com/en/g/fish-eat-fish",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "tunnel-rush",
+      "title": "Tunnel Rush",
+      "url": "https://poki.com/en/g/tunnel-rush",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "zombie-rush",
+      "title": "Zombie Rush",
+      "url": "https://poki.com/en/g/zombie-rush",
+      "category": "two-player",
+      "tags": [
+        "zombie"
+      ],
+      "featured": false
+    },
+    {
+      "id": "two-button-bounce",
+      "title": "Two Button Bounce",
+      "url": "https://poki.com/en/g/two-button-bounce",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "partytoons",
+      "title": "PartyToons",
+      "url": "https://poki.com/en/g/partytoons",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "friday-night-funkin",
+      "title": "Friday Night Funkin'",
+      "url": "https://poki.com/en/g/friday-night-funkin",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "blumgi-slime",
+      "title": "Blumgi Slime",
+      "url": "https://poki.com/en/g/blumgi-slime",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "rooftop-snipers",
+      "title": "Rooftop Snipers",
+      "url": "https://poki.com/en/g/rooftop-snipers",
+      "category": "two-player",
+      "tags": [
+        "shooting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "rooftop-snipers-2",
+      "title": "Rooftop Snipers 2",
+      "url": "https://poki.com/en/g/rooftop-snipers-2",
+      "category": "two-player",
+      "tags": [
+        "shooting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "shady-bears",
+      "title": "Shady Bears",
+      "url": "https://poki.com/en/g/shady-bears",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "stickman-climb-2",
+      "title": "Stickman Climb 2",
+      "url": "https://poki.com/en/g/stickman-climb-2",
+      "category": "two-player",
+      "tags": [
+        "stickman"
+      ],
+      "featured": false
+    },
+    {
+      "id": "get-on-top",
+      "title": "Get On Top",
+      "url": "https://poki.com/en/g/get-on-top",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "duo-survival",
+      "title": "Duo Survival",
+      "url": "https://poki.com/en/g/duo-survival",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "gobattle2",
+      "title": "GoBattle 2",
+      "url": "https://poki.com/en/g/gobattle2",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "fortz",
+      "title": "Fortz",
+      "url": "https://poki.com/en/g/fortz",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "thumb-fighter",
+      "title": "Thumb Fighter",
+      "url": "https://poki.com/en/g/thumb-fighter",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "bad-ice-cream",
+      "title": "Bad Ice-Cream",
+      "url": "https://poki.com/en/g/bad-ice-cream",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "bad-ice-cream-2",
+      "title": "Bad Ice-Cream 2",
+      "url": "https://poki.com/en/g/bad-ice-cream-2",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "bad-ice-cream-3",
+      "title": "Bad Ice-Cream 3",
+      "url": "https://poki.com/en/g/bad-ice-cream-3",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "tank-trouble-2",
+      "title": "Tank Trouble 2",
+      "url": "https://poki.com/en/g/tank-trouble-2",
+      "category": "two-player",
+      "tags": [
+        "tanks"
+      ],
+      "featured": false
+    },
+    {
+      "id": "duo-vikings",
+      "title": "Duo Vikings",
+      "url": "https://poki.com/en/g/duo-vikings",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "gswitch",
+      "title": "G-Switch",
+      "url": "https://poki.com/en/g/gswitch",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "gswitch-2",
+      "title": "G-Switch 2",
+      "url": "https://poki.com/en/g/gswitch-2",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "g-switch-3",
+      "title": "G-Switch 3",
+      "url": "https://poki.com/en/g/g-switch-3",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "g-switch-4",
+      "title": "G-Switch 4",
+      "url": "https://poki.com/en/g/g-switch-4",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "sumo-party",
+      "title": "Sumo Party",
+      "url": "https://poki.com/en/g/sumo-party",
+      "category": "two-player",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "blocky-blast-puzzle",
+      "title": "Blocky Blast Puzzle",
+      "url": "https://poki.com/en/g/blocky-blast-puzzle",
+      "category": "puzzle",
+      "tags": [
+        "blocks"
+      ],
+      "featured": true
+    },
+    {
+      "id": "2048",
+      "title": "2048",
+      "url": "https://poki.com/en/g/2048",
+      "category": "puzzle",
+      "tags": [
+        "merge"
+      ],
+      "featured": true
+    },
+    {
+      "id": "sudoku",
+      "title": "Sudoku",
+      "url": "https://poki.com/en/g/sudoku",
+      "category": "puzzle",
+      "tags": [
+        "sudoku"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ultimate-sudoku",
+      "title": "Ultimate Sudoku",
+      "url": "https://poki.com/en/g/ultimate-sudoku",
+      "category": "puzzle",
+      "tags": [
+        "sudoku"
+      ],
+      "featured": false
+    },
+    {
+      "id": "water-color-sort",
+      "title": "Water Color Sort",
+      "url": "https://poki.com/en/g/water-color-sort",
+      "category": "puzzle",
+      "tags": [
+        "sorting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "cover-orange",
+      "title": "Cover Orange",
+      "url": "https://poki.com/en/g/cover-orange",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "happy-glass",
+      "title": "Happy Glass",
+      "url": "https://poki.com/en/g/happy-glass",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "little-alchemy-2",
+      "title": "Little Alchemy 2",
+      "url": "https://poki.com/en/g/little-alchemy-2",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "brain-test-tricky-puzzles",
+      "title": "Brain Test: Tricky Puzzles",
+      "url": "https://poki.com/en/g/brain-test-tricky-puzzles",
+      "category": "puzzle",
+      "tags": [
+        "brain"
+      ],
+      "featured": false
+    },
+    {
+      "id": "brain-test-2-tricky-stories",
+      "title": "Brain Test 2: Tricky Stories",
+      "url": "https://poki.com/en/g/brain-test-2-tricky-stories",
+      "category": "puzzle",
+      "tags": [
+        "brain"
+      ],
+      "featured": false
+    },
+    {
+      "id": "who-is",
+      "title": "Who Is?",
+      "url": "https://poki.com/en/g/who-is",
+      "category": "puzzle",
+      "tags": [
+        "brain"
+      ],
+      "featured": false
+    },
+    {
+      "id": "infinity-loop",
+      "title": "Infinity Loop",
+      "url": "https://poki.com/en/g/infinity-loop",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "1010-color-match",
+      "title": "1010 Color Match",
+      "url": "https://poki.com/en/g/1010-color-match",
+      "category": "puzzle",
+      "tags": [
+        "blocks"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tetra-blocks",
+      "title": "Tetra Blocks",
+      "url": "https://poki.com/en/g/tetra-blocks",
+      "category": "puzzle",
+      "tags": [
+        "blocks"
+      ],
+      "featured": false
+    },
+    {
+      "id": "blocks-8",
+      "title": "Blocks 8",
+      "url": "https://poki.com/en/g/blocks-8",
+      "category": "puzzle",
+      "tags": [
+        "blocks"
+      ],
+      "featured": false
+    },
+    {
+      "id": "sandtris",
+      "title": "Sandtris",
+      "url": "https://poki.com/en/g/sandtris",
+      "category": "puzzle",
+      "tags": [
+        "blocks"
+      ],
+      "featured": false
+    },
+    {
+      "id": "watermelon-drop",
+      "title": "Watermelon Drop",
+      "url": "https://poki.com/en/g/watermelon-drop",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "merge-to-million",
+      "title": "Merge to Million",
+      "url": "https://poki.com/en/g/merge-to-million",
+      "category": "puzzle",
+      "tags": [
+        "merge"
+      ],
+      "featured": false
+    },
+    {
+      "id": "car-parking-jam",
+      "title": "Car Parking Jam",
+      "url": "https://poki.com/en/g/car-parking-jam",
+      "category": "puzzle",
+      "tags": [
+        "parking"
+      ],
+      "featured": false
+    },
+    {
+      "id": "traffic-escape",
+      "title": "Traffic Escape!",
+      "url": "https://poki.com/en/g/traffic-escape",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "draw-the-road",
+      "title": "Draw The Road",
+      "url": "https://poki.com/en/g/draw-the-road",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "love-balls",
+      "title": "Love Balls",
+      "url": "https://poki.com/en/g/love-balls",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "sugar-sugar-html5",
+      "title": "Sugar, Sugar",
+      "url": "https://poki.com/en/g/sugar-sugar-html5",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "longcat",
+      "title": "Longcat",
+      "url": "https://poki.com/en/g/longcat",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "there-is-no-game",
+      "title": "There Is No Game",
+      "url": "https://poki.com/en/g/there-is-no-game",
+      "category": "puzzle",
+      "tags": [
+        "brain"
+      ],
+      "featured": false
+    },
+    {
+      "id": "impossible-13",
+      "title": "Impossible 13",
+      "url": "https://poki.com/en/g/impossible-13",
+      "category": "puzzle",
+      "tags": [
+        "brain"
+      ],
+      "featured": false
+    },
+    {
+      "id": "spot-the-differences",
+      "title": "Spot the Differences",
+      "url": "https://poki.com/en/g/spot-the-differences",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "factory-balls-forever",
+      "title": "Factory Balls Forever",
+      "url": "https://poki.com/en/g/factory-balls-forever",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "hangman",
+      "title": "Hangman",
+      "url": "https://poki.com/en/g/hangman",
+      "category": "puzzle",
+      "tags": [
+        "words"
+      ],
+      "featured": false
+    },
+    {
+      "id": "4-pics-1-word",
+      "title": "4 Pics 1 Word",
+      "url": "https://poki.com/en/g/4-pics-1-word",
+      "category": "puzzle",
+      "tags": [
+        "words"
+      ],
+      "featured": false
+    },
+    {
+      "id": "nonogram",
+      "title": "Nonogram",
+      "url": "https://poki.com/en/g/nonogram",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "snake-solver",
+      "title": "Snake Solver",
+      "url": "https://poki.com/en/g/snake-solver",
+      "category": "puzzle",
+      "tags": [
+        "snake"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bubble-shooter-lak",
+      "title": "Bubble Shooter",
+      "url": "https://poki.com/en/g/bubble-shooter-lak",
+      "category": "puzzle",
+      "tags": [
+        "shooting"
+      ],
+      "featured": false
+    },
+    {
+      "id": "unpuzzle",
+      "title": "Unpuzzle",
+      "url": "https://poki.com/en/g/unpuzzle",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "rescue-the-fish",
+      "title": "Rescue the Fish",
+      "url": "https://poki.com/en/g/rescue-the-fish",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "where-is-find-hidden-objects",
+      "title": "Where Is? Find Hidden Objects",
+      "url": "https://poki.com/en/g/where-is-find-hidden-objects",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "free-the-key",
+      "title": "Free The Key",
+      "url": "https://poki.com/en/g/free-the-key",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "nuts-and-bolts-screwing-puzzle",
+      "title": "Nuts and Bolts: Screwing Puzzle",
+      "url": "https://poki.com/en/g/nuts-and-bolts-screwing-puzzle",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "subway-surfers-blast",
+      "title": "Subway Surfers Blast",
+      "url": "https://poki.com/en/g/subway-surfers-blast",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "subway-surfers-match",
+      "title": "Subway Surfers Match",
+      "url": "https://poki.com/en/g/subway-surfers-match",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "growmi",
+      "title": "Growmi",
+      "url": "https://poki.com/en/g/growmi",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "hex-frvr",
+      "title": "Hex FRVR",
+      "url": "https://poki.com/en/g/hex-frvr",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "numbers-match",
+      "title": "Numbers Match 2448",
+      "url": "https://poki.com/en/g/numbers-match",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "word-slide",
+      "title": "Word Slide",
+      "url": "https://poki.com/en/g/word-slide",
+      "category": "puzzle",
+      "tags": [
+        "words"
+      ],
+      "featured": false
+    },
+    {
+      "id": "wordssearch",
+      "title": "WordsSearch",
+      "url": "https://poki.com/en/g/wordssearch",
+      "category": "puzzle",
+      "tags": [
+        "words"
+      ],
+      "featured": false
+    },
+    {
+      "id": "jigsaw-gems",
+      "title": "Jigsaw Gems",
+      "url": "https://poki.com/en/g/jigsaw-gems",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "bounce-ball",
+      "title": "Bounce Ball",
+      "url": "https://poki.com/en/g/bounce-ball",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "wood-blocks-3d",
+      "title": "Wood Blocks 3D",
+      "url": "https://poki.com/en/g/wood-blocks-3d",
+      "category": "puzzle",
+      "tags": [
+        "blocks"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pop-it-master",
+      "title": "Pop It Master",
+      "url": "https://poki.com/en/g/pop-it-master",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "rotate",
+      "title": "Rotate",
+      "url": "https://poki.com/en/g/rotate",
+      "category": "puzzle",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "chess-pro",
+      "title": "Chess Pro",
+      "url": "https://poki.com/en/g/chess-pro",
+      "category": "board",
+      "tags": [
+        "chess"
+      ],
+      "featured": true
+    },
+    {
+      "id": "master-chess",
+      "title": "Master Chess",
+      "url": "https://poki.com/en/g/master-chess",
+      "category": "board",
+      "tags": [
+        "chess"
+      ],
+      "featured": false
+    },
+    {
+      "id": "master-checkers",
+      "title": "Master Checkers",
+      "url": "https://poki.com/en/g/master-checkers",
+      "category": "board",
+      "tags": [
+        "2-player",
+        "checkers"
+      ],
+      "featured": false
+    },
+    {
+      "id": "checkers-multiplayer",
+      "title": "Checkers Multiplayer",
+      "url": "https://poki.com/en/g/checkers-multiplayer",
+      "category": "board",
+      "tags": [
+        "checkers",
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "four-in-a-row",
+      "title": "Four in a Row",
+      "url": "https://poki.com/en/g/four-in-a-row",
+      "category": "board",
+      "tags": [
+        "2-player"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ludo-multiplayer",
+      "title": "Ludo Multiplayer",
+      "url": "https://poki.com/en/g/ludo-multiplayer",
+      "category": "board",
+      "tags": [
+        "2-player",
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "snakes-and-ladders",
+      "title": "Snakes and Ladders",
+      "url": "https://poki.com/en/g/snakes-and-ladders",
+      "category": "board",
+      "tags": [
+        "2-player",
+        "snake"
+      ],
+      "featured": false
+    },
+    {
+      "id": "backgammon-html5",
+      "title": "Backgammon Online",
+      "url": "https://poki.com/en/g/backgammon-html5",
+      "category": "board",
+      "tags": [
+        "2-player",
+        "multiplayer"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tic-tac-toe-3",
+      "title": "Tic Tac Toe Ultimate",
+      "url": "https://poki.com/en/g/tic-tac-toe-3",
+      "category": "board",
+      "tags": [
+        "2-player"
+      ],
+      "featured": false
+    },
+    {
+      "id": "mahjong-collection",
+      "title": "Mahjong Collection",
+      "url": "https://poki.com/en/g/mahjong-collection",
+      "category": "board",
+      "tags": [
+        "mahjong"
+      ],
+      "featured": false
+    },
+    {
+      "id": "cafe-mahjong",
+      "title": "Cafe Mahjong",
+      "url": "https://poki.com/en/g/cafe-mahjong",
+      "category": "board",
+      "tags": [
+        "mahjong"
+      ],
+      "featured": false
+    },
+    {
+      "id": "solitaire-ultimate",
+      "title": "Solitaire Ultimate",
+      "url": "https://poki.com/en/g/solitaire-ultimate",
+      "category": "board",
+      "tags": [
+        "cards"
+      ],
+      "featured": false
+    },
+    {
+      "id": "freecell-solitaire",
+      "title": "Freecell Solitaire",
+      "url": "https://poki.com/en/g/freecell-solitaire",
+      "category": "board",
+      "tags": [
+        "cards"
+      ],
+      "featured": false
+    },
+    {
+      "id": "solitaire-klondike-2",
+      "title": "Solitaire Klondike 2.0",
+      "url": "https://poki.com/en/g/solitaire-klondike-2",
+      "category": "board",
+      "tags": [
+        "cards"
+      ],
+      "featured": false
+    },
+    {
+      "id": "monkey-mart",
+      "title": "Monkey Mart",
+      "url": "https://poki.com/en/g/monkey-mart",
+      "category": "simulation",
+      "tags": [],
+      "featured": true
+    },
+    {
+      "id": "vehicle-clean-simulator",
+      "title": "Vehicle Clean Simulator",
+      "url": "https://poki.com/en/g/vehicle-clean-simulator",
+      "category": "simulation",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "car-detailing-master",
+      "title": "Car Detailing Master",
+      "url": "https://poki.com/en/g/car-detailing-master",
+      "category": "simulation",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "power-wash-cleanup",
+      "title": "Power Wash Cleanup",
+      "url": "https://poki.com/en/g/power-wash-cleanup",
+      "category": "simulation",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "id": "kates-cooking-party-2",
+      "title": "Kate's Cooking Party 2",
+      "url": "https://poki.com/en/g/kates-cooking-party-2",
+      "category": "simulation",
+      "tags": [
+        "2-player"
+      ],
+      "featured": false
+    }
+  ]
+}

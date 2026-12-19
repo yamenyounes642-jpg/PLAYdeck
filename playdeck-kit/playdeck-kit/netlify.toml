@@ -1,0 +1,17 @@
+# Netlify settings for PlayDeck. Netlify reads this file automatically.
+
+[build]
+  publish = "."
+
+# Re-check the games list often, so edits to poki-games.json show up quickly.
+[[headers]]
+  for = "/poki-games.json"
+  [headers.values]
+    Cache-Control = "public, max-age=300, must-revalidate"
+    Content-Type = "application/json; charset=utf-8"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

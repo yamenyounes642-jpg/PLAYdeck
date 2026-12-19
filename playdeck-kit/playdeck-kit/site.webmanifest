@@ -1,0 +1,11 @@
+{
+  "name": "PlayDeck – Free Online Games",
+  "short_name": "PlayDeck",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f3d3e",
+  "theme_color": "#0f3d3e",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
